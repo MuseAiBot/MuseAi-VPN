@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Muse VPN 1-minute IP test diagram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0E14"/>
+      <stop offset="1" stop-color="#141A26"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#F2C230"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#gold)"/>
+  <rect x="0" y="634" width="1280" height="6" fill="url(#gold)"/>
+
+  <text x="640" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="#F2C230" letter-spacing="2">MUSE VPN — 1-MINUTE IP TEST</text>
+  <text x="640" y="108" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#E8EAF0">Direct IP vs IP through the Worker</text>
+
+  <!-- Step 1: Direct -->
+  <rect x="60" y="150" width="340" height="260" rx="16" fill="#1A2233" stroke="#D4AF37" stroke-width="2"/>
+  <text x="230" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#F2C230">1 · DIRECT</text>
+  <text x="230" y="236" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#E8EAF0">GET api.ipify.org</text>
+  <text x="230" y="278" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">Your IP</text>
+  <text x="230" y="316" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9AA3B2">No Worker in the path</text>
+  <text x="230" y="348" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9AA3B2">This is the baseline</text>
+
+  <!-- Arrow 1 -->
+  <text x="460" y="290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="#F2C230">→</text>
+
+  <!-- Worker -->
+  <rect x="520" y="150" width="340" height="260" rx="16" fill="#1A2233" stroke="#D4AF37" stroke-width="2"/>
+  <text x="690" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#F2C230">WORKER EXIT</text>
+  <text x="690" y="236" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#E8EAF0">GET /health → ok</text>
+  <text x="690" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#E8EAF0">GET /ip → egress IP</text>
+  <text x="690" y="316" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#F2C230">X-Muse-Key required</text>
+  <text x="690" y="348" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9AA3B2">Paid only — no key, no use</text>
+
+  <!-- Arrow 2 -->
+  <text x="920" y="290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="#F2C230">→</text>
+
+  <!-- Step 2: Through Worker -->
+  <rect x="980" y="150" width="240" height="260" rx="16" fill="#1A2233" stroke="#D4AF37" stroke-width="2"/>
+  <text x="1100" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#F2C230">2 · VIA WORKER</text>
+  <text x="1100" y="236" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#E8EAF0">GET /ip</text>
+  <text x="1100" y="278" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">Cloudflare IP</text>
+  <text x="1100" y="316" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9AA3B2">A different IP</text>
+  <text x="1100" y="348" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9AA3B2">That is the proof</text>
+
+  <!-- Result bar -->
+  <rect x="60" y="450" width="1160" height="96" rx="16" fill="#F2C230"/>
+  <text x="640" y="490" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#0B0E14">Changed: True</text>
+  <text x="640" y="524" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#0B0E14">Direct IP ≠ Worker IP — the 1-minute test passes</text>
+
+  <text x="640" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#9AA3B2">Git-FED • fedpromptly.com</text>
+</svg>

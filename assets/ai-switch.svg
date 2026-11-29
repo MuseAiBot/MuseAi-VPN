@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Muse AI auto-switch diagram: Muse tests the Cloudflare Worker exit and the Open Tether exit, picks the faster one, and writes active_exit.json">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b12"/>
+      <stop offset="1" stop-color="#14141f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#f5d76e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect x="10" y="10" width="1260" height="620" fill="none" stroke="#d4af37" stroke-width="3" rx="16"/>
+  <rect x="22" y="22" width="1236" height="596" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.35" rx="10"/>
+
+  <!-- Title -->
+  <text x="640" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="bold" fill="#f5d76e" letter-spacing="3">MUSE AI AUTO-SWITCH</text>
+  <text x="640" y="106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#e8e8e8">The paid feature — Muse picks the faster exit for you</text>
+  <line x1="340" y1="126" x2="940" y2="126" stroke="#d4af37" stroke-width="2"/>
+
+  <!-- Left: Worker exit -->
+  <rect x="60" y="160" width="340" height="180" fill="#1a1a26" stroke="#d4af37" stroke-width="2" rx="12"/>
+  <text x="230" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#f5d76e">WORKER EXIT</text>
+  <text x="230" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#ffffff">Cloudflare Worker</text>
+  <text x="230" y="262" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#c9c9c9">Paid key required</text>
+  <text x="230" y="290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#c9c9c9">/health  •  /ip  •  /proxy</text>
+  <text x="230" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#9a9a9a">Exit 1</text>
+
+  <!-- Center: Muse AI agent -->
+  <rect x="470" y="150" width="340" height="200" fill="#2a2113" stroke="#f5d76e" stroke-width="3" rx="12"/>
+  <text x="640" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#f5d76e">MUSE AI AGENT</text>
+  <text x="640" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#ffffff">Tests both exits</text>
+  <text x="640" y="258" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#ffffff">Measures speed + latency</text>
+  <text x="640" y="288" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#ffffff">Picks the faster exit</text>
+  <text x="640" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#f5d76e">No manual pick</text>
+
+  <!-- Right: Open Tether exit -->
+  <rect x="880" y="160" width="340" height="180" fill="#1a1a26" stroke="#d4af37" stroke-width="2" rx="12"/>
+  <text x="1050" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#f5d76e">OPEN TETHER EXIT</text>
+  <text x="1050" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#ffffff">FedNet Open Tether</text>
+  <text x="1050" y="262" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#c9c9c9">Phone USB tether</text>
+  <text x="1050" y="290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#c9c9c9">SOCKS5  •  port 1080</text>
+  <text x="1050" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#9a9a9a">Exit 2</text>
+
+  <!-- Arrows: Muse tests both -->
+  <line x1="470" y1="215" x2="410" y2="215" stroke="#f5d76e" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="810" y1="215" x2="870" y2="215" stroke="#f5d76e" stroke-width="3"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f5d76e"/>
+    </marker>
+  </defs>
+  <text x="440" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f5d76e">test</text>
+  <text x="840" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f5d76e">test</text>
+
+  <!-- Step labels -->
+  <text x="230" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#f5d76e">1  •  TEST</text>
+  <text x="640" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#f5d76e">2  •  MEASURE</text>
+  <text x="1050" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#f5d76e">3  •  PICK FASTER</text>
+
+  <!-- Output -->
+  <line x1="640" y1="350" x2="640" y2="400" stroke="#f5d76e" stroke-width="3"/>
+  <rect x="390" y="400" width="500" height="110" fill="#1a1a26" stroke="#f5d76e" stroke-width="2" rx="12"/>
+  <text x="640" y="438" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Writes active_exit.json</text>
+  <text x="640" y="474" text-anchor="middle" font-family="monospace" font-size="20" fill="#f5d76e">{ "active": "worker" }</text>
+  <text x="640" y="498" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#c9c9c9">or "tether" — whichever is faster</text>
+
+  <!-- Footer -->
+  <line x1="340" y1="556" x2="940" y2="556" stroke="#d4af37" stroke-width="1" opacity="0.6"/>
+  <text x="640" y="592" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#f5d76e">Git-FED • fedpromptly.com</text>
+</svg>

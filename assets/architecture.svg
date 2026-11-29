@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="MuseAi-VPN architecture diagram">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E8C15A"/>
+    </marker>
+    <linearGradient id="goldline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E8C15A"/>
+      <stop offset="1" stop-color="#B8963A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="#0B0E14"/>
+  <rect x="12" y="12" width="1256" height="616" rx="18" fill="none" stroke="#E8C15A" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Title -->
+  <text x="640" y="60" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="bold" fill="#E8C15A">MuseAi-VPN</text>
+  <text x="640" y="92" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#AAB3C2">Architecture — Different type, not traditional</text>
+
+  <!-- Arrows (drawn first, under boxes) -->
+  <line x1="262" y1="252" x2="472" y2="192" stroke="#E8C15A" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="262" y1="288" x2="472" y2="408" stroke="#E8C15A" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="808" y1="192" x2="1012" y2="252" stroke="#E8C15A" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="808" y1="408" x2="1012" y2="288" stroke="#E8C15A" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Arrow labels -->
+  <text x="366" y="196" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#E8C15A">Exit 1 — Worker</text>
+  <text x="366" y="396" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#E8C15A">Exit 2 — Tether</text>
+
+  <!-- Source: Phone / PC -->
+  <rect x="40" y="200" width="220" height="140" rx="14" fill="#151B29" stroke="#E8C15A" stroke-width="2"/>
+  <text x="150" y="248" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#F2F2F2">Phone / PC</text>
+  <text x="150" y="282" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#AAB3C2">Client</text>
+  <text x="150" y="308" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#AAB3C2">Muse AI user</text>
+
+  <!-- Middle top: Cloudflare Worker -->
+  <rect x="480" y="120" width="320" height="160" rx="14" fill="#1A2233" stroke="#E8C15A" stroke-width="2.5"/>
+  <text x="640" y="158" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#E8C15A">Cloudflare Worker</text>
+  <text x="640" y="186" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#F2F2F2">The exit</text>
+  <text x="640" y="222" text-anchor="middle" font-family="monospace, Courier, monospace" font-size="18" font-weight="bold" fill="#FFFFFF">/health  •  /ip  •  /proxy</text>
+  <text x="640" y="254" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#AAB3C2">Egress IP: a Cloudflare IP</text>
+
+  <!-- Middle bottom: Open Tether -->
+  <rect x="480" y="360" width="320" height="120" rx="14" fill="#151B29" stroke="#E8C15A" stroke-width="2"/>
+  <text x="640" y="402" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#F2F2F2">Open Tether</text>
+  <text x="640" y="432" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#AAB3C2">Second exit — phone IP</text>
+  <text x="640" y="458" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#AAB3C2">Phone shares its connection</text>
+
+  <!-- Destination: Internet -->
+  <rect x="1020" y="200" width="220" height="140" rx="14" fill="#151B29" stroke="#E8C15A" stroke-width="2"/>
+  <text x="1130" y="248" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#F2F2F2">Internet</text>
+  <text x="1130" y="282" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#AAB3C2">What sites see</text>
+  <text x="1130" y="308" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#AAB3C2">Cloudflare IP or phone IP</text>
+
+  <!-- AI switch note -->
+  <rect x="240" y="512" width="800" height="52" rx="26" fill="#151B29" stroke="#E8C15A" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="640" y="544" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#F2F2F2">Muse AI auto-switch: tests both exits, picks the faster one — paid, X-Muse-Key required</text>
+
+  <!-- Footer -->
+  <text x="640" y="606" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#E8C15A">Git-FED • fedpromptly.com</text>
+</svg>
