@@ -1,0 +1,6 @@
+name = "muse-vpn"
+main = "worker.js"
+compatibility_date = "2026-11-29"
+# Public route uses a flat path on www.fedpromptly.com, no subdomain, per Git-FED rule.
+# Set this in Cloudflare dashboard after deploy, do not guess the zone setup here.
+# workers_dev = true for the 1-minute test only, never in public posts.
