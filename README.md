@@ -1,8 +1,12 @@
 # Muse VPN
 
+![Muse VPN hero](assets/hero.svg)
+
 Different type, not traditional. No VPN server farm.
 
 Cloudflare Worker is the exit. Client goes to the Worker, the Worker goes to the internet. The IP the internet sees is a Cloudflare IP.
+
+![Muse VPN logo](assets/logo.svg)
 
 ## What it is
 
@@ -17,6 +21,8 @@ Cloudflare Worker is the exit. Client goes to the Worker, the Worker goes to the
 - Not free. No key, no use. Every request needs `X-Muse-Key`.
 
 ## How it works
+
+![Muse VPN architecture](assets/architecture.svg)
 
 ```
 Phone / PC -> Cloudflare Worker -> internet
@@ -46,6 +52,8 @@ Worker endpoints, all need the key:
 
 ## 1 minute test
 
+![Muse VPN 1 minute IP test](assets/ip-test.svg)
+
 Set the key and the Worker URL, then run the client:
 
 ```
@@ -62,6 +70,8 @@ curl -H "X-Muse-Key: <key>" <worker url>/ip
 ```
 
 ## AI auto switch
+
+![Muse VPN AI auto switch](assets/ai-switch.svg)
 
 ```
 MUSE_VPN_URL=<worker url> MUSE_VPN_KEY=<key> python3 ai_switch.py
