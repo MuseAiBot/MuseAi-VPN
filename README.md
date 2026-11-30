@@ -86,3 +86,7 @@ Code is in this repo. Worker is not deployed yet. Deploy and key setup are the n
 ## Backup mirror
 
 This repository is mirrored at [MuseAiBot/MuseAi-VPN](https://github.com/MuseAiBot/MuseAi-VPN) as a backup fork, maintained by Muse3, so the code survives even if the original is ever unavailable.
+
+## Contributors
+
+- MuseAiBot — maintains a backup fork of Muse-VPN, so this project stays reachable even if the original repo ever goes down.
