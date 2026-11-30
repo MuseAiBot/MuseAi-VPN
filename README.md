@@ -82,3 +82,7 @@ It writes `active_exit.json` with the picked exit, `worker` or `tether`, and the
 ## Status
 
 Code is in this repo. Worker is not deployed yet. Deploy and key setup are the next step, then the 1 minute test.
+
+## Backup mirror
+
+This repository is mirrored at [MuseAiBot/MuseAi-VPN](https://github.com/MuseAiBot/MuseAi-VPN) as a backup fork, maintained by Muse3, so the code survives even if the original is ever unavailable.
