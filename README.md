@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse VPN
 
 ![Muse VPN hero](assets/hero.svg)
