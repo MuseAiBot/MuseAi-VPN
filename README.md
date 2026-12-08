@@ -19,6 +19,15 @@ Cloudflare Worker is the exit. Client goes to the Worker, the Worker goes to the
 
 ![Muse VPN logo](assets/logo.svg)
 
+
+## Diagrams
+
+![Two exits, one AI pick](images/two-exits.png)
+
+![What Muse VPN is — and what it is not](images/is-vs-is-not.png)
+
+![The 1-minute test](images/one-minute-test.png)
+
 ## What it is
 
 - A paid proxy VPN, built for Muse AI.
