@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-VPN, please cite it as below."
+type: software
+title: MuseAi-VPN
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse VPN - different type, not traditional. Cloudflare Worker exit, paid key only, AI auto-switch between Worker and Open Tether."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-VPN"
+url: "https://museaibot.github.io/MuseAi-VPN/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
