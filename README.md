@@ -11,7 +11,6 @@
 
 # Muse VPN
 
-![Muse VPN hero](assets/hero.svg)
 
 Different type, not traditional. No VPN server farm.
 
